@@ -4,7 +4,7 @@ title: Patterns Privacy Policy
 
 # Privacy Policy for Patterns
 
-_Effective date: December 3, 2026_
+_Effective date: January 1, 2027_
 
 Patterns is an app for noticing thoughts that keep coming back. What you write in it is personal, so the app is built to keep it on your device.
 
@@ -19,9 +19,10 @@ Patterns is made by Essi Suomalainen ("I"). If you have questions about this pol
 The app stores the following **only on your device**, in the app's own local storage:
 
 - the thoughts you log, the times you logged them and the category you chose
-- what you add to a thought: thinking traps, a name for it, answers to the "Step back" prompts, and whether you let it go
+- what you add to a thought: thinking traps, a name for it, answers to the "Step back" prompts, whether it helps you, and whether you let it go
+- the days you did the daily check-in
 - the name you enter during setup, if you enter one
-- your settings: reminder time, weekly summary, app lock, and whether you finished the introduction
+- your settings: reminder times, weekly summary, app lock, and whether you finished the introduction
 
 I have no server, so none of this is sent to me or to anyone else. I cannot see, read, recover or delete it. If you use Patterns in a web browser, the same information is kept in that browser's local storage on your computer.
 
@@ -34,7 +35,7 @@ I have no server, so none of this is sent to me or to anyone else. I cannot see,
 
 ## Features that use your device
 
-**Reminders.** The daily reminder and the weekly summary are scheduled on your device. They are not push notifications, so no notification token or message passes through any server. The app asks for permission to show notifications only when you turn a reminder on, and you can turn reminders off in Settings at any time.
+**Reminders.** The daily reminder, the midday check-in and the weekly summary are scheduled on your device. They are not push notifications, so no notification token or message passes through any server. The app asks for permission to show notifications only when you turn a reminder on, and you can turn reminders off in Settings at any time.
 
 **App lock.** If you turn on app lock, your device's own Face ID, fingerprint or passcode check is used. The operating system handles this: the app only learns whether the check succeeded and never receives your biometric data or passcode.
 
