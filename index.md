@@ -4,7 +4,7 @@ title: Patterns Privacy Policy
 
 # Privacy Policy for Patterns
 
-_Effective date: January 1, 2027_
+_Effective date: January 2, 2027_
 
 Patterns is an app for noticing thoughts that keep coming back. What you write in it is personal, so the app is built to keep it on your device.
 
@@ -12,7 +12,7 @@ Patterns is an app for noticing thoughts that keep coming back. What you write i
 
 ## Who I am
 
-Patterns is made by Essi Suomalainen ("I"). If you have questions about this policy, contact me at essi.smlnn@gmail.com.
+Patterns is made by Essi Suomalainen ("I"). If you have questions about this policy, contact me at app.thoughtpatterns@gmail.com.
 
 ## What the app stores, and where
 
@@ -66,4 +66,4 @@ If I change this policy, I will update it here and change the effective date abo
 ## Contact
 
 Essi Suomalainen
-essi.smlnn@gmail.com
+app.thoughtpatterns@gmail.com
